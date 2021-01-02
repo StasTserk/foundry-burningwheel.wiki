@@ -119,3 +119,15 @@ The Skills section as well as the Learning and Practice section are where all of
 5. By contrast, the "Learn New Skill" button allows for the normal gameplay of unlocking new skills via beginner's luck. Skills created/imported this way will be set as "Learning".
 6. Skills being learned track the number of beginner's luck tests still needed to fully unlock the skill.
 7. For tracking time spent in practice, a text area is provided alongside the skills being learned.
+
+## Injury and Recovery
+
+![Injury and Recover](images/character/ptgs.png)
+
+For tracking wounds and recovery the section provides the PTGS as well as areas for marking down treatment.
+1. Pressing the small icon next to "Tolerance" will force the sheet to recalculate the various wound thresholds given their Health, Mortal Wound, and other stats.
+2. For each coordinate on the PTGS, it is possible to change what kind of wound it corresponds to by clicking on the dropdown above the coordinate itself.
+3. Wounds may be tracked by clicking the dots below each wound coordinate. A hidden button above the three dots may be clicked to clear all the wound inputs.
+4. The obstacle penalty and the number of dice subtracted by wounds are displayed here. Skills and Stats that are reduced to 0 from wounds highlight red in the other sections character sheet.
+5. For invoking the health test for the "Shrug it Off" or "Grit your Teeth" rules, these buttons may be pressed. They highlight in green if the process was successful and they are currently active.
+6. When recovering from an injury, you can mark down the number of dice that have been recovered as well as information about the injury being treated.
