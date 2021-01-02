@@ -96,3 +96,9 @@ Hold information about spells known by the character as well as a number of inpu
 5. For sustained spells, their name and original obstacle can be noted down. Clicking the roll button beside each entry will have the caster make another spellcasting tax test in order to maintain the spell.
 6. The spell detail section shows the skill used to cast the spell (note this skill must be picked in order to cast the spell via its' roll button and only Sorcerous skills owned by the character are possible to choose here). In addition some information like the actions and obstacle of the spell appear here as well.
 7. Two buttons are provided for adding new spells directly from the sheet. "Add New Spell" simply imports or creates the spell with no other work, whereas "Learn New Spell" imports the spell while also setting it into the "In Practicals" mode.
+
+## Notes and Other Miscellanea
+
+![Notes and Other Miscellanea](images/character/misc.png)
+
+Basic section with a number of editable text areas that allow for ad-hoc notes to be added to the sheet. For a more robust option, it's best to assign players some journal entries for them to edit themselves.
