@@ -42,3 +42,16 @@ For storing the myriad of character, die, and call-on traits a character may pos
 2. Icons for broadcasting to chat, editing, and deleting the trait.
 3. Clickable `+` icons for adding or importing new beliefs into the character.
 4. Text area showing the description of the belief it is associated with.
+
+## Stats
+
+![Stats](images/character/stats.png)
+
+Contains the 6 core stats on the character sheet. Each entry may be dragged into the macro bar for easy rolling access for the player.
+1. Name of the stat
+2. Inputs for tracking Artha spent on rolls with the stat. May also include the tax if input if the stat may be taxed.
+3. Tracking for the stat advancement noting how many tests are needed and providing clickable bubbles for manual tracking. Most of the tracking is done automatically when rolling, however.
+4. Shade, Exponent, and Roll button for each stat.
+5. Button toggling of the stat dice should be open ended.
+6. `V` Icon which may be clicked to hide most of the stat information aside from the shade and exponent.
+7. Inputs for the character stride and mounted stride.
