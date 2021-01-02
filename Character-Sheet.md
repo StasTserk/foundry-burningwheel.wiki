@@ -134,7 +134,7 @@ For tracking wounds and recovery the section provides the PTGS as well as areas 
 
 ## Weapons and Armor
 
-![Weapons and Armor](images/character/armor.png)
+![Weapons and Armor](images/character/armor-alt.png)
 
 A section for displaying the information relating to the character weapons and armor as well as for making attacks and testing armor. Each weapon entry is draggable and may be dropped into the macro bar for quick access to commonly used weapon attacks.
 1. Name of the weapon. For melee weapons this also includes any alternate attack modes as separate entries.
