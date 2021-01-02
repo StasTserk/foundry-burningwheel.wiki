@@ -102,3 +102,20 @@ Hold information about spells known by the character as well as a number of inpu
 ![Notes and Other Miscellanea](images/character/misc.png)
 
 Basic section with a number of editable text areas that allow for ad-hoc notes to be added to the sheet. For a more robust option, it's best to assign players some journal entries for them to edit themselves.
+
+## Skills and Practice
+
+![Skills and Practice](images/character/skills.png)
+
+The Skills section as well as the Learning and Practice section are where all of the skills each character uses will appear.
+
+### Skills
+1. Each skill will appear as an entry with the skill name, it's shade, exponent, and a roll button.
+2. As with other rollable items, skills can be expanded to show a more detailed view including their advancement tracking, artha expenditures, and edit/delete icons.
+3. The Shade and Exponent can be modified directly for each skill.
+4. Pressing the "Add New Skill" will allow a user to import or create a new skill to be added directly to the sheet as a full skill.
+
+### Learning and Practice
+5. By contrast, the "Learn New Skill" button allows for the normal gameplay of unlocking new skills via beginner's luck. Skills created/imported this way will be set as "Learning".
+6. Skills being learned track the number of beginner's luck tests still needed to fully unlock the skill.
+7. For tracking time spent in practice, a text area is provided alongside the skills being learned.
