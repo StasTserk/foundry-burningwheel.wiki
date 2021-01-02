@@ -51,7 +51,15 @@ Contains the 6 core stats on the character sheet. Each entry may be dragged into
 1. Name of the stat
 2. Inputs for tracking Artha spent on rolls with the stat. May also include the tax if input if the stat may be taxed.
 3. Tracking for the stat advancement noting how many tests are needed and providing clickable bubbles for manual tracking. Most of the tracking is done automatically when rolling, however.
-4. Shade, Exponent, and Roll button for each stat.
+4. Editable Shade, and Exponent inputs as well as a Roll button for each stat.
 5. Button toggling of the stat dice should be open ended.
 6. `V` Icon which may be clicked to hide most of the stat information aside from the shade and exponent.
 7. Inputs for the character stride and mounted stride.
+
+## Attributes
+
+![Attributes](images/character/atts.png)
+Contains the character's derived attributes as well as optional abilities and information about character finances.
+1. Contains two entries for custom attributes commonly used for emotional attributes like Human Faith, Elven Grief, etc.
+2. Input for adding noting down how many dice of cash as well as funds are available to the character. In addition some small inputs for noting down loans, debt, etc. are provided.
+3. A number of derived attributes which are calculated based on things like Health, Forte, Speed, and other statistics of the character.
