@@ -75,3 +75,11 @@ Information about the social connections of the character including relationship
 3. If a circles test needs to be made to contact a relationship, the button may be pressed to invoke the bonus die one is afforded on the circles test for trying to Circles up a known contact.
 4. Listing of reputations, infamous reputations appear in red, positive ones appear in green. Icons can be clicked to edit or delete the reputations.
 5. List of affiliations and their respective dice. Icons can be clicked to edit or delete the affiliations.
+
+## Gear, Possessions and Property
+
+![Gear, Possessions and Property](images/character/gear.png)
+
+A list of all the items and property the character carries and owns.
+1. Each item is color coded based on type. Weapons in red, armor in blue, possessions in gold, and property in green. The icons by the name may be clicked to edit or delete each respective item.
+2. This button may be pressed to import an item into the sheet or create a new item directly.
