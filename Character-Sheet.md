@@ -58,8 +58,20 @@ Contains the 6 core stats on the character sheet. Each entry may be dragged into
 
 ## Attributes
 
-![Attributes](images/character/atts.png)
+![Attributes](images/character/attrs.png)
+
 Contains the character's derived attributes as well as optional abilities and information about character finances.
 1. Contains two entries for custom attributes commonly used for emotional attributes like Human Faith, Elven Grief, etc.
 2. Input for adding noting down how many dice of cash as well as funds are available to the character. In addition some small inputs for noting down loans, debt, etc. are provided.
 3. A number of derived attributes which are calculated based on things like Health, Forte, Speed, and other statistics of the character.
+
+## Relationships and Reputations
+
+![Relationships and Reputations](images/character/rels.png)
+
+Information about the social connections of the character including relationships, reputations and affiliations.
+1. `+` icons allow for adding each item type through the sheet directly.
+2. For relationships which use the optional relationship building rules, progress may be tracked.
+3. If a circles test needs to be made to contact a relationship, the button may be pressed to invoke the bonus die one is afforded on the circles test for trying to Circles up a known contact.
+4. Listing of reputations, infamous reputations appear in red, positive ones appear in green. Icons can be clicked to edit or delete the reputations.
+5. List of affiliations and their respective dice. Icons can be clicked to edit or delete the affiliations.
