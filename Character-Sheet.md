@@ -5,9 +5,13 @@ The Character Sheet for the Burning Wheel system aims to act as a play aid, auto
 
 Each section can be collapsed, by pressing the section header, to hide its' contents if they are not currently useful, allowing for relatively easy access to the numerous parts of the sheet the player must interact with on a regular basis.
 
+***
+
+For a large majority of the sections in the sheet, the various items that are held in them are draggable, which allows a GM to move items out of sheets to preserve them separately, to transfer them between characters, or for players to drop them into the macro bar for easy access.
+
 The following breakdown will detail the various parts of the character sheet itself.
 
-### Character Index
+## Character Index
 
 <img align="left" src="images/character/index.png">
 
@@ -16,3 +20,15 @@ This section contains the basic information including the following sections:
 2. General information about the character.
 3. A number of settings for the character sheet are accessible here through the character sheet, and if enabled the icon for showing the Character Burner worksheet will appear here as well.
 4. Unspent Artha available to the character can be tracked in the three inputs here.
+
+## Beliefs and Instincts
+
+<img align="left" src="images/character/beliefs.png">
+
+These two sections contain the beliefs and instinct information for a character. Both beliefs and instincts use the same layout for each entry.
+1. The Belief name. Clicking on it brings up a more detailed form for the belief itself which includes artha spent towards achieving the belief.
+2. Fate/Persona/Deeds checkboxes to be used during the game. Mark these if you believe your actions should earn you rewards at the end of the session for pursuing the beliefs.
+3. When clicked, the chat bubble icon will broadcast a chat message outlining the belief or instinct's text as well as noting any artha or persona spent on it.
+4. The trash can icon will allow a player to delete the belief from their sheet.
+5. A text area for writing down the body of the belief itself.
+6. The `+` icon can be clicked to add a new belief to the sheet.
