@@ -13,7 +13,7 @@ The following breakdown will detail the various parts of the character sheet its
 
 ## Character Index
 
-<img align="left" src="images/character/index.png">
+![Character Index](images/character/index.png)
 
 This section contains the basic information including the following sections:
 1. The character portrait can be edited by clicking on it. Images may be uploaded as needed to pick the look of the character.
@@ -23,7 +23,7 @@ This section contains the basic information including the following sections:
 
 ## Beliefs and Instincts
 
-<img align="left" src="images/character/beliefs.png">
+![Beliefs and Instincts](images/character/beliefs.png)
 
 These two sections contain the beliefs and instinct information for a character. Both beliefs and instincts use the same layout for each entry.
 1. The Belief name. Clicking on it brings up a more detailed form for the belief itself which includes artha spent towards achieving the belief.
