@@ -32,3 +32,13 @@ These two sections contain the beliefs and instinct information for a character.
 4. The trash can icon will allow a player to delete the belief from their sheet.
 5. A text area for writing down the body of the belief itself.
 6. The `+` icon can be clicked to add a new belief to the sheet.
+
+## Traits
+
+![Traits](images/character/traits.png)
+
+For storing the myriad of character, die, and call-on traits a character may possess.
+1. The name of the belief, may be clicked to toggle a section showing any description that may be associated with the trait.
+2. Icons for broadcasting to chat, editing, and deleting the trait.
+3. Clickable `+` icons for adding or importing new beliefs into the character.
+4. Text area showing the description of the belief it is associated with.
