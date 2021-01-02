@@ -83,3 +83,16 @@ Information about the social connections of the character including relationship
 A list of all the items and property the character carries and owns.
 1. Each item is color coded based on type. Weapons in red, armor in blue, possessions in gold, and property in green. The icons by the name may be clicked to edit or delete each respective item.
 2. This button may be pressed to import an item into the sheet or create a new item directly.
+
+## Spells
+
+![Spells](images/character/spells.png)
+
+Hold information about spells known by the character as well as a number of inputs for maintained spells.
+1. Inputs for the number of spells being consecutively maintained (which directly affects Will tax in the stats section) as well as the Forte tax due to spell tax tests (which directly affect Forte tax in the stats section)
+2. Spell name as well as clickable icon that shows some of the details of the spell itself.
+3. If a spell is currently being learned, the number of tests left in practicals are traced here.
+4. If a spell can act as a weapon, basic IMS information is displayed as well.
+5. For sustained spells, their name and original obstacle can be noted down. Clicking the roll button beside each entry will have the caster make another spellcasting tax test in order to maintain the spell.
+6. The spell detail section shows the skill used to cast the spell (note this skill must be picked in order to cast the spell via its' roll button and only Sorcerous skills owned by the character are possible to choose here). In addition some information like the actions and obstacle of the spell appear here as well.
+7. Two buttons are provided for adding new spells directly from the sheet. "Add New Spell" simply imports or creates the spell with no other work, whereas "Learn New Spell" imports the spell while also setting it into the "In Practicals" mode.
