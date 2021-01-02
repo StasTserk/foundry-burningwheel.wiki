@@ -131,3 +131,17 @@ For tracking wounds and recovery the section provides the PTGS as well as areas 
 4. The obstacle penalty and the number of dice subtracted by wounds are displayed here. Skills and Stats that are reduced to 0 from wounds highlight red in the other sections character sheet.
 5. For invoking the health test for the "Shrug it Off" or "Grit your Teeth" rules, these buttons may be pressed. They highlight in green if the process was successful and they are currently active.
 6. When recovering from an injury, you can mark down the number of dice that have been recovered as well as information about the injury being treated.
+
+## Weapons and Armor
+
+![Weapons and Armor](images/character/armor.png)
+
+A section for displaying the information relating to the character weapons and armor as well as for making attacks and testing armor. Each weapon entry is draggable and may be dropped into the macro bar for quick access to commonly used weapon attacks.
+1. Name of the weapon. For melee weapons this also includes any alternate attack modes as separate entries.
+2. IMS and other information about each weapon.
+3. Skill selection dropdown. Must be chosen in order to roll using the weapon. Only martial skills that are owned by the character (learning or otherwise) can be chosen here.
+4. Draggable Roll Button. If a skill is specified to be used with the weapon, clicking the button will ensure extra weapon information is included in the roll message as well as any effects due to the weapon's quality are taken into account.
+5. Any training skills (like Armor Training) which aren't tested directly and simply indicate training in a particular martial area are displayed here instead of in the skills section.
+6. Any penalties from the worn Armor are displayed here. These are also taken into account when testing relevant skills.
+7. The armor section shows an entry for each possible hit location and allows those to be tested separately.
+8. Damage to the armor is tracked on the sheet. It is automatically tracked when testing armor, but may be adjusted manually as well.
