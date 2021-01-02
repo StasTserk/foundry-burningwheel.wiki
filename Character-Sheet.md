@@ -1,11 +1,7 @@
 <img align="left" src="images/character/sheet.png" width="250" height="226">
 The Character Sheet for the Burning Wheel system aims to act as a play aid, automating tracking, consolidating information and generally making each player's lives easier. Eschewing the format of the official paper version of the game's character sheet, the foundry implementation sheet is laid out as a series of collapsible sections roughly corresponding to the same sections as seen in the live version.
 
-***
-
 Each section can be collapsed, by pressing the section header, to hide its' contents if they are not currently useful, allowing for relatively easy access to the numerous parts of the sheet the player must interact with on a regular basis.
-
-***
 
 For a large majority of the sections in the sheet, the various items that are held in them are draggable, which allows a GM to move items out of sheets to preserve them separately, to transfer them between characters, or for players to drop them into the macro bar for easy access.
 
