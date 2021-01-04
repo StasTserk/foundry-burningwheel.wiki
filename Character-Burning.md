@@ -33,6 +33,4 @@ To accommodate usage without relying on data entry, the character burner also ac
 
 ## Advanced Burner Use
 
-<video controls preload width="1524" height="626">
-  <source src="images/basics/burning/burner-lifepath.webm">
-</video>
+<video src="images/basics/burning/burrner-lifepath.webm" width="320" height="200" controls preload></video>
