@@ -33,4 +33,5 @@ To accommodate usage without relying on data entry, the character burner also ac
 
 ## Advanced Burner Use
 
-<video src="images/basics/burning/burrner-lifepath.webm" width="320" height="200" controls preload></video>
+![Drag and drop functionality in the burner](images/basics/burning/burning-drag.gif")
+
