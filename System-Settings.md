@@ -1,0 +1,4 @@
+Reachable via Game Settings > Configure Settings > System Settings the system allows for two things to be adjusted (everything else is perfect, thanks).
+
+ - GM Difficulty: Enabled by default, this enabled the panel in the bottom right which can be controlled by the GM to set the obstacle for the next test. Disabling this will have every player prompted for an obstacle (defaulting to 3) for each of their tests instead.
+ - Display Images on Item Sheets: Disabled by default, turning this on adds a portrait area similar to the actor sheets (though much smaller) to every item sheet in the game. Enable if you want to be able to more easily add images to all your skills and traits, disable if you don't want to look at `mystery-man.svg` every time you edit an item.
