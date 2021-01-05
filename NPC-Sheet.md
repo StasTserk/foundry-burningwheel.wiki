@@ -3,7 +3,9 @@ NPC Actor sheets are meant as a way for the GM to have all the relevant informat
 <p align="center">
   <img src="images/npc.png">
 </p>
+
 ## Sheet Sections:
+
 1. As with the Character, the NPC has an editable portrait section, which can be changed by clicking on it.
 2. The Editable Name field of the actor.
 3. Clicking the pencil and paper icon will change the sheet into "Edit Mode" where the NPC stats and other aspects can be configured.
