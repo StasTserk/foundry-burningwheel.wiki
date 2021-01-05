@@ -3,6 +3,7 @@
  - [Rolling Dice](https://github.com/StasTserk/foundry-burningwheel/wiki/Rolling-Dice)
  - [Compendium Use](https://github.com/StasTserk/foundry-burningwheel/wiki/Compendium-Use)
  - [Character Burning](https://github.com/StasTserk/foundry-burningwheel/wiki/Character-Burning)
+ - [System Settings](https://github.com/StasTserk/foundry-burningwheel/wiki/System-Settings)
 ## [Actor Types](https://github.com/StasTserk/foundry-burningwheel/wiki/Actor-Types)
  - [Character Sheet](https://github.com/StasTserk/foundry-burningwheel/wiki/Character-Sheet)
  - [NPC Sheet](https://github.com/StasTserk/foundry-burningwheel/wiki/NPC-Sheet)
