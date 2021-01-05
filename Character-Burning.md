@@ -33,5 +33,12 @@ To accommodate usage without relying on data entry, the character burner also ac
 
 ## Advanced Burner Use
 
-![Drag and drop functionality in the burner](images/basics/burning/burning-drag.gif")
+![Drag and drop functionality in the burner](images/basics/burning/burning-drag.gif)
 
+To leverage any created content in a game world, the character burner worksheet has been configured to accept all sorts of things to be dropped directly onto it.
+
+Dropping most items, including skills, traits, weapons, armor and other possessions will have the character sheet cache those items and insert their data into the next empty entry in the corresponding section of the sheet.
+
+However, with Settings and the Lifepath item type, the majority of the complexity and data entry of the process can be automated away. Dropping a lifepath onto the worksheet will fill out the different fields corresponding to the resources, stat points, and other intrinsic qualities of the lifepath. In addition, the skills and traits that come with the lifepath will be automatically filled out in their respective sections and the correct entries will be marked as required.
+
+Repeating lifepaths and the diminishing returns inherent in the act should also me something that is modeled correctly here.
